@@ -99,6 +99,18 @@ export const publications: Publication[] = [];
 
 export const news: News[] = [
   {
+    id: 12,
+    title: "Team Off By One ranked #1 in the M(IT)^2 Winter 26-27 Beginner Team Round (Open Division - Online) at the MIT Informatics Tournament",
+    year: "2026",
+    category: "Competition",
+  },
+  {
+    id: 13,
+    title: "Team CipherX earned the Bronze Brick Award (#41/107 in Pakistan) and Participation Award (#278/486 globally) at UC Berkeley's CALICO Fall '26",
+    year: "2026",
+    category: "Competition",
+  },
+  {
     id: 1,
     title: "Built PDFGuard Security Utility at Open Scientific Intelligence Hackathon",
     year: "2026",
